@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasiha Krishnan — Full-Stack Java Developer</title>
+<meta name="description" content="Portfolio of Rasiha Krishnan, Full-Stack Java Developer and ML enthusiast. Java, Spring Boot, MySQL, and applied machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+<noscript><style>.page-transition{display:none !important;}</style></noscript>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar container" aria-label="Primary">
+    <a href="index.html" class="navbar__brand">rasiha<span class="cursor-blink" aria-hidden="true">_</span></a>
+    <ul class="navbar__tabs" id="navTabs">
+      <li><a href="index.html" class="navbar__tab" data-page="index.html">home</a></li>
+      <li><a href="projects.html" class="navbar__tab" data-page="projects.html">work</a></li>
+      <li><a href="journey.html" class="navbar__tab" data-page="journey.html">connect</a></li>
+      <span class="navbar__indicator" id="navIndicator" aria-hidden="true"></span>
+    </ul>
+    <div class="navbar__actions">
+      <button type="button" class="navbar__cmd-btn" id="cmdTrigger" aria-haspopup="dialog" aria-controls="commandPalette">
+        <span class="navbar__cmd-icon" aria-hidden="true">&gt;_</span><span>jump to</span><kbd>/</kbd>
+      </button>
+      <button type="button" class="navbar__menu-btn" id="menuToggle" aria-expanded="false" aria-controls="commandPalette" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="command-palette" id="commandPalette" role="dialog" aria-modal="true" aria-label="Jump to section" aria-hidden="true">
+  <div class="command-palette__backdrop" data-cp-close></div>
+  <div class="command-palette__panel">
+    <div class="command-palette__input-row">
+      <span class="command-palette__prompt" aria-hidden="true">$</span>
+      <input type="text" id="cpInput" class="command-palette__input" placeholder="jump-to section..." autocomplete="off" aria-label="Filter sections">
+      <button type="button" class="command-palette__close" data-cp-close>esc</button>
+    </div>
+    <ul class="command-palette__list" id="cpList" role="listbox">
+      <li class="command-palette__item is-active" data-page="index.html" data-anchor="about" data-key="1" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">About</span><span class="cp-hint">1</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="experience" data-key="2" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Experience</span><span class="cp-hint">2</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="skills" data-key="3" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Skills</span><span class="cp-hint">3</span></li>
+      <li class="command-palette__item" data-page="projects.html" data-anchor="projects" data-key="4" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Projects</span><span class="cp-hint">4</span></li>
+      <li class="command-palette__item" data-page="projects.html" data-anchor="achievements" data-key="5" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Achievements</span><span class="cp-hint">5</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="journey" data-key="6" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">DSA Journey</span><span class="cp-hint">6</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="certifications" data-key="7" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Certifications</span><span class="cp-hint">7</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="contact" data-key="8" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Contact</span><span class="cp-hint">8</span></li>
+    </ul>
+    <p class="command-palette__empty" id="cpEmpty" hidden>No section matches "<span id="cpEmptyQuery"></span>"</p>
+  </div>
+</div>
+
+<main id="main" data-page-enter>
+
+  <section class="hero" id="hero">
+    <canvas class="bg-network" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="container hero__inner">
+      <div class="hero__text" data-reveal>
+        <p class="eyebrow">software developer</p>
+        <h1 class="hero__name">Rasiha Krishnan</h1>
+        <p class="hero__role">Full-Stack Java Developer <span class="hero__divider">|</span> ML Enthusiast</p>
+        <p class="hero__summary">Computer Science undergraduate building scalable REST APIs with Java and Spring Boot. Two internships in, with hands-on experience across full-stack development, relational databases, and applied machine learning.</p>
+        <div class="hero__cta">
+          <a href="projects.html#projects" class="btn btn--primary">View projects</a>
+          <a href="journey.html#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__media" data-reveal>
+        <div class="hero__frame">
+          <img src="assets/images/profile-photo.jpg" alt="Portrait of Rasiha Krishnan" width="640" height="640" loading="eager">
+        </div>
+        <span class="hero__tag">building since 2023</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <p class="eyebrow" data-reveal>about</p>
+      <h2 class="section-title" data-reveal>Backend-focused, ML-curious.</h2>
+      <div class="about__grid">
+        <p class="about__bio" data-reveal>
+          I'm a final-year Computer Science student at JJ College of Engineering and Technology (CGPA 8.94/10), currently interning as an Associate Software Engineer at Krishnova LLP. My focus is backend engineering with Java and Spring Boot — building REST APIs and relational schemas that hold up under real use. Alongside that, I've analyzed millions of real-world records for sentiment and pattern insights using Python and classical ML. I like systems that are both correct and useful, and I care about the details that separate a working prototype from something production-ready.
+        </p>
+        <ul class="about__stats">
+          <li data-reveal><span class="about__stat-value">8.94</span><span class="about__stat-label">CGPA / 10.0</span></li>
+          <li data-reveal><span class="about__stat-value">2</span><span class="about__stat-label">internships completed</span></li>
+          <li data-reveal><span class="about__stat-value">3.3M</span><span class="about__stat-label">records analyzed</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="container">
+      <p class="eyebrow" data-reveal>experience</p>
+      <h2 class="section-title" data-reveal>Two internships, real ownership.</h2>
+      <ol class="timeline">
+        <li class="timeline__item" data-reveal>
+          <span class="timeline__dot"></span>
+          <div class="timeline__content">
+            <p class="timeline__meta">Mar 2026 — Present</p>
+            <h3 class="timeline__role">Associate Software Engineer Intern</h3>
+            <p class="timeline__org">Krishnova LLP · Remote</p>
+            <ul class="timeline__list">
+              <li>Spearheading full-stack web application development using Spring Boot and React, owning the pipeline end-to-end from API design to frontend integration.</li>
+              <li>Partnering with a cross-functional remote team on database schema planning and REST API architecture decisions.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item" data-reveal>
+          <span class="timeline__dot"></span>
+          <div class="timeline__content">
+            <p class="timeline__meta">Jun 2025 — Aug 2025</p>
+            <h3 class="timeline__role">Software Engineering Intern</h3>
+            <p class="timeline__org">Prodesk IT · Remote</p>
+            <ul class="timeline__list">
+              <li>Architected and maintained 5+ RESTful APIs in Java, strengthening client-server communication reliability.</li>
+              <li>Overhauled 10+ SQL queries with optimized joins and indexing, cutting average API response time by 30%.</li>
+              <li>Shipped 3 frontend modules in HTML, CSS, and JavaScript; triaged and resolved 15+ UI and API defects across 2 release cycles.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <p class="eyebrow" data-reveal>skills</p>
+      <h2 class="section-title" data-reveal>What I build with.</h2>
+      <div class="skills__groups">
+        <div class="skills__group" data-reveal>
+          <h3 class="skills__group-title">Languages</h3>
+          <ul class="tag-list">
+            <li class="tag">Java</li><li class="tag">C</li><li class="tag">SQL</li><li class="tag">JavaScript</li><li class="tag">Python</li>
+          </ul>
+        </div>
+        <div class="skills__group" data-reveal>
+          <h3 class="skills__group-title">Frameworks &amp; Libraries</h3>
+          <ul class="tag-list">
+            <li class="tag">Spring Boot</li><li class="tag">Pandas</li><li class="tag">Scikit-learn</li>
+          </ul>
+        </div>
+        <div class="skills__group" data-reveal>
+          <h3 class="skills__group-title">Databases</h3>
+          <ul class="tag-list">
+            <li class="tag">MySQL</li>
+          </ul>
+        </div>
+        <div class="skills__group" data-reveal>
+          <h3 class="skills__group-title">Tools</h3>
+          <ul class="tag-list">
+            <li class="tag">Git</li><li class="tag">GitHub</li><li class="tag">Postman</li><li class="tag">VS Code</li><li class="tag">Linux</li>
+          </ul>
+        </div>
+        <div class="skills__group" data-reveal>
+          <h3 class="skills__group-title">Concepts</h3>
+          <ul class="tag-list">
+            <li class="tag">REST APIs</li><li class="tag">OOP</li><li class="tag">DBMS</li><li class="tag">Data Structures</li><li class="tag">Machine Learning</li><li class="tag">NLP</li><li class="tag">Data Analysis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <p>&copy; 2026 Rasiha Krishnan. Built with HTML, CSS &amp; JavaScript.</p>
+    <ul class="site-footer__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="journey.html">Connect</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect — Rasiha Krishnan</title>
+<meta name="description" content="DSA journey, certifications, and contact details for Rasiha Krishnan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="connect">
+<div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+<noscript><style>.page-transition{display:none !important;}</style></noscript>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar container" aria-label="Primary">
+    <a href="index.html" class="navbar__brand">rasiha<span class="cursor-blink" aria-hidden="true">_</span></a>
+    <ul class="navbar__tabs" id="navTabs">
+      <li><a href="index.html" class="navbar__tab" data-page="index.html">home</a></li>
+      <li><a href="projects.html" class="navbar__tab" data-page="projects.html">work</a></li>
+      <li><a href="journey.html" class="navbar__tab" data-page="journey.html">connect</a></li>
+      <span class="navbar__indicator" id="navIndicator" aria-hidden="true"></span>
+    </ul>
+    <div class="navbar__actions">
+      <button type="button" class="navbar__cmd-btn" id="cmdTrigger" aria-haspopup="dialog" aria-controls="commandPalette">
+        <span class="navbar__cmd-icon" aria-hidden="true">&gt;_</span><span>jump to</span><kbd>/</kbd>
+      </button>
+      <button type="button" class="navbar__menu-btn" id="menuToggle" aria-expanded="false" aria-controls="commandPalette" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="command-palette" id="commandPalette" role="dialog" aria-modal="true" aria-label="Jump to section" aria-hidden="true">
+  <div class="command-palette__backdrop" data-cp-close></div>
+  <div class="command-palette__panel">
+    <div class="command-palette__input-row">
+      <span class="command-palette__prompt" aria-hidden="true">$</span>
+      <input type="text" id="cpInput" class="command-palette__input" placeholder="jump-to section..." autocomplete="off" aria-label="Filter sections">
+      <button type="button" class="command-palette__close" data-cp-close>esc</button>
+    </div>
+    <ul class="command-palette__list" id="cpList" role="listbox">
+      <li class="command-palette__item" data-page="index.html" data-anchor="about" data-key="1" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">About</span><span class="cp-hint">1</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="experience" data-key="2" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Experience</span><span class="cp-hint">2</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="skills" data-key="3" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Skills</span><span class="cp-hint">3</span></li>
+      <li class="command-palette__item" data-page="projects.html" data-anchor="projects" data-key="4" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Projects</span><span class="cp-hint">4</span></li>
+      <li class="command-palette__item" data-page="projects.html" data-anchor="achievements" data-key="5" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Achievements</span><span class="cp-hint">5</span></li>
+      <li class="command-palette__item is-active" data-page="journey.html" data-anchor="journey" data-key="6" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">DSA Journey</span><span class="cp-hint">6</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="certifications" data-key="7" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Certifications</span><span class="cp-hint">7</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="contact" data-key="8" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Contact</span><span class="cp-hint">8</span></li>
+    </ul>
+    <p class="command-palette__empty" id="cpEmpty" hidden>No section matches "<span id="cpEmptyQuery"></span>"</p>
+  </div>
+</div>
+
+<main id="main" data-page-enter>
+
+  <section class="page-intro">
+    <canvas class="bg-network" id="introCanvas" aria-hidden="true"></canvas>
+    <div class="container">
+      <p class="eyebrow" data-reveal>connect</p>
+      <h1 class="section-title section-title--lg" data-reveal>Journey, credentials &amp; contact.</h1>
+      <p class="page-intro__lede" data-reveal>How I practice, what I've certified in, and how to reach me.</p>
+    </div>
+  </section>
+
+  <section class="journey" id="journey">
+    <div class="container journey-layout">
+      <div class="journey__text" data-reveal>
+        <p class="eyebrow">learning</p>
+        <h2 class="section-title">DSA Journey</h2>
+        <p>I treat data structures and algorithms as a practice, not a one-time cram. My approach moves in three phases: building solid foundations in arrays, strings, and recursion; moving into trees, graphs, and dynamic programming; and finally applying all of it under interview-like time pressure through timed practice and contests.</p>
+        <p>This habit is also what led me to build the <strong>Smart Interview Preparation Tracker</strong> — I wanted a single place to log problems, see patterns in what I was struggling with, and stay accountable to a schedule instead of solving at random.</p>
+        <ol class="journey__phases">
+          <li><span class="journey__phase-num">01</span><span>Foundations — arrays, strings, recursion</span></li>
+          <li><span class="journey__phase-num">02</span><span>Core DSA — trees, graphs, dynamic programming</span></li>
+          <li><span class="journey__phase-num">03</span><span>Interview practice — timed problems and contests</span></li>
+        </ol>
+      </div>
+      <aside class="journey__card" data-reveal>
+        <p class="journey__card-eyebrow">profile</p>
+        <p class="journey__card-title">LeetCode</p>
+        <p class="journey__card-desc">Problem-solving history and contest activity.</p>
+        <a href="https://leetcode.com/u/Rasiha_JJCET/" target="_blank" rel="noopener" class="btn btn--ghost btn--full">View profile &rarr;</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="certifications" id="certifications">
+    <div class="container">
+      <p class="eyebrow" data-reveal>certifications</p>
+      <h2 class="section-title" data-reveal>Certifications</h2>
+      <div class="certs-grid">
+        <article class="cert-card" data-reveal>
+          <span class="cert-card__icon">&#9673;</span>
+          <h3 class="cert-card__title">AI Fluency</h3>
+          <p class="cert-card__issuer">Anthropic</p>
+          <p class="cert-card__desc">Practical techniques for directing, delegating, and evaluating AI systems in real workflows.</p>
+        </article>
+        <article class="cert-card" data-reveal>
+          <span class="cert-card__icon">&#9673;</span>
+          <h3 class="cert-card__title">Model Context Protocol (MCP)</h3>
+          <p class="cert-card__issuer">Anthropic</p>
+          <p class="cert-card__desc">Building and integrating tools using Anthropic's open protocol for connecting AI systems to external data and services.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-layout">
+      <div class="contact__intro" data-reveal>
+        <p class="eyebrow">contact</p>
+        <h2 class="section-title">Let's talk.</h2>
+        <p>Open to full-stack and backend roles, internships, and interesting collaborations. The fastest way to reach me is email.</p>
+        <ul class="contact-links">
+          <li><a href="mailto:rasihakrishnan@gmail.com" class="contact-link"><span class="contact-link__icon" aria-hidden="true">&#9993;</span>rasihakrishnan@gmail.com</a></li>
+          <li><a href="tel:+919159172262" class="contact-link"><span class="contact-link__icon" aria-hidden="true">&#9742;</span>+91 91591 72262</a></li>
+          <li><a href="https://github.com/Rasihakrishnan" target="_blank" rel="noopener" class="contact-link"><span class="contact-link__icon" aria-hidden="true">&#128187;</span>github.com/Rasihakrishnan</a></li>
+          <li><a href="https://linkedin.com/in/rasiha-krishnan-780332292" target="_blank" rel="noopener" class="contact-link"><span class="contact-link__icon" aria-hidden="true">&#128279;</span>linkedin.com/in/rasiha-krishnan</a></li>
+          <li><a href="https://leetcode.com/u/Rasiha" target="_blank" rel="noopener" class="contact-link"><span class="contact-link__icon" aria-hidden="true">&#60;/&gt;</span>leetcode.com/u/Rasiha</a></li>
+        </ul>
+      </div>
+      <form class="contact-form" data-reveal>
+        <div class="form-group">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-input form-textarea" id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send message</button>
+        <p class="form-note">Form validation and delivery wiring lands in Stage 4.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <p>&copy; 2026 Rasiha Krishnan. Built with HTML, CSS &amp; JavaScript.</p>
+    <ul class="site-footer__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="journey.html">Connect</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Rasiha Krishnan</title>
+<meta name="description" content="Featured projects and achievements from Rasiha Krishnan: full-stack Java applications, ML pipelines, and hardware prototypes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="work">
+<div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+<noscript><style>.page-transition{display:none !important;}</style></noscript>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar container" aria-label="Primary">
+    <a href="index.html" class="navbar__brand">rasiha<span class="cursor-blink" aria-hidden="true">_</span></a>
+    <ul class="navbar__tabs" id="navTabs">
+      <li><a href="index.html" class="navbar__tab" data-page="index.html">home</a></li>
+      <li><a href="projects.html" class="navbar__tab" data-page="projects.html">work</a></li>
+      <li><a href="journey.html" class="navbar__tab" data-page="journey.html">connect</a></li>
+      <span class="navbar__indicator" id="navIndicator" aria-hidden="true"></span>
+    </ul>
+    <div class="navbar__actions">
+      <button type="button" class="navbar__cmd-btn" id="cmdTrigger" aria-haspopup="dialog" aria-controls="commandPalette">
+        <span class="navbar__cmd-icon" aria-hidden="true">&gt;_</span><span>jump to</span><kbd>/</kbd>
+      </button>
+      <button type="button" class="navbar__menu-btn" id="menuToggle" aria-expanded="false" aria-controls="commandPalette" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="command-palette" id="commandPalette" role="dialog" aria-modal="true" aria-label="Jump to section" aria-hidden="true">
+  <div class="command-palette__backdrop" data-cp-close></div>
+  <div class="command-palette__panel">
+    <div class="command-palette__input-row">
+      <span class="command-palette__prompt" aria-hidden="true">$</span>
+      <input type="text" id="cpInput" class="command-palette__input" placeholder="jump-to section..." autocomplete="off" aria-label="Filter sections">
+      <button type="button" class="command-palette__close" data-cp-close>esc</button>
+    </div>
+    <ul class="command-palette__list" id="cpList" role="listbox">
+      <li class="command-palette__item" data-page="index.html" data-anchor="about" data-key="1" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">About</span><span class="cp-hint">1</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="experience" data-key="2" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Experience</span><span class="cp-hint">2</span></li>
+      <li class="command-palette__item" data-page="index.html" data-anchor="skills" data-key="3" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Skills</span><span class="cp-hint">3</span></li>
+      <li class="command-palette__item is-active" data-page="projects.html" data-anchor="projects" data-key="4" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Projects</span><span class="cp-hint">4</span></li>
+      <li class="command-palette__item" data-page="projects.html" data-anchor="achievements" data-key="5" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Achievements</span><span class="cp-hint">5</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="journey" data-key="6" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">DSA Journey</span><span class="cp-hint">6</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="certifications" data-key="7" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Certifications</span><span class="cp-hint">7</span></li>
+      <li class="command-palette__item" data-page="journey.html" data-anchor="contact" data-key="8" role="option"><span class="cp-arrow">&rarr;</span><span class="cp-label">Contact</span><span class="cp-hint">8</span></li>
+    </ul>
+    <p class="command-palette__empty" id="cpEmpty" hidden>No section matches "<span id="cpEmptyQuery"></span>"</p>
+  </div>
+</div>
+
+<main id="main" data-page-enter>
+
+  <section class="page-intro">
+    <canvas class="bg-network" id="introCanvas" aria-hidden="true"></canvas>
+    <div class="container">
+      <p class="eyebrow" data-reveal>work</p>
+      <h1 class="section-title section-title--lg" data-reveal>Projects &amp; achievements.</h1>
+      <p class="page-intro__lede" data-reveal>Four projects spanning backend systems, applied ML, and hardware — plus the competitions and recognitions along the way.</p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="project-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media project-card__media--placeholder">
+            <svg class="project-card__placeholder-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4L2 12L8 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 4L22 12L16 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="project-card__placeholder-label">dashboard preview</span>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__eyebrow">01 / full-stack</p>
+            <h3 class="project-card__title">Smart Interview Preparation Tracker</h3>
+            <p class="project-card__desc">A full-stack platform to track DSA problems, monitor prep progress, and stay consistent for technical interviews.</p>
+            <ul class="project-card__features">
+              <li>5+ REST APIs in Spring Boot for authentication, problem tracking, analytics, and recommendations</li>
+              <li>Interactive dashboards and charts (Chart.js) for progress visualization</li>
+              <li>User-specific data with secure authentication</li>
+            </ul>
+            <ul class="tag-list tag-list--sm">
+              <li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">MySQL</li><li class="tag">JavaScript</li><li class="tag">Chart.js</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media" data-gallery>
+            <img src="assets/images/project-telecom-dashboard-1.jpg" alt="Telecom complaint dashboard — complaint volume and top states" class="project-card__image" data-gallery-main>
+            <div class="project-card__thumbs">
+              <button type="button" class="project-card__thumb is-active" data-src="assets/images/project-telecom-dashboard-1.jpg" aria-label="View complaint volume dashboard"></button>
+              <button type="button" class="project-card__thumb" data-src="assets/images/project-telecom-dashboard-2.jpg" aria-label="View sentiment breakdown dashboard"></button>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__eyebrow">02 / data &amp; ml</p>
+            <h3 class="project-card__title">Telecom Consumer Complaint Intelligence &amp; Sentiment Analysis</h3>
+            <p class="project-card__desc">Ingested and analyzed 3.3M telecom complaints and 62K YouTube comments to surface consumer sentiment and business insights.</p>
+            <ul class="project-card__features">
+              <li>Full ETL pipeline cutting data noise by 40%</li>
+              <li>TF-IDF feature extraction pushing sentiment classification accuracy to 85%</li>
+              <li>Random Forest and XGBoost modeling with SHAP explainability</li>
+            </ul>
+            <ul class="tag-list tag-list--sm">
+              <li class="tag">Python</li><li class="tag">Pandas</li><li class="tag">Scikit-learn</li><li class="tag">NLP</li><li class="tag">XGBoost</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media project-card__media--placeholder">
+            <svg class="project-card__placeholder-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M7.5 7.5a6.5 6.5 0 0 0 0 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.5 7.5a6.5 6.5 0 0 1 0 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4.5 4.5a11 11 0 0 0 0 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/><path d="M19.5 4.5a11 11 0 0 1 0 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/></svg>
+            <span class="project-card__placeholder-label">sensor system</span>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__eyebrow">03 / iot hardware</p>
+            <h3 class="project-card__title">Smart Bike Safety System</h3>
+            <p class="project-card__desc">A sensor-based rider safety system focused on real-time hazard detection and emergency alerting.</p>
+            <ul class="project-card__features">
+              <li>Real-time sensor monitoring for rider safety signals</li>
+              <li>Automatic emergency alert triggering on incident detection</li>
+              <li>Hardware-software integration for continuous monitoring</li>
+            </ul>
+            <ul class="tag-list tag-list--sm">
+              <li class="tag">IoT</li><li class="tag">Sensors</li><li class="tag">Embedded C</li><li class="tag">Hardware</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media">
+            <img src="assets/images/project-wheelchair-prototype.jpg" alt="Voice-controlled wheelchair prototype build with Raspberry Pi wiring" class="project-card__image">
+            <span class="project-card__badge">prototype</span>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__eyebrow">04 / accessibility</p>
+            <h3 class="project-card__title">Voice Recognition Wheelchair Prototype</h3>
+            <p class="project-card__desc">An assistive mobility prototype controlled entirely through voice commands, built on Raspberry Pi 4.</p>
+            <ul class="project-card__features">
+              <li>95%+ voice command recognition accuracy using Python audio libraries</li>
+              <li>Sub-1-second hardware-software latency for real-time motor control</li>
+              <li>Designed for accessibility-first human-computer interaction</li>
+            </ul>
+            <ul class="tag-list tag-list--sm">
+              <li class="tag">Raspberry Pi</li><li class="tag">Python</li><li class="tag">Voice Recognition</li><li class="tag">Hardware</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <p class="eyebrow" data-reveal>achievements</p>
+      <h2 class="section-title" data-reveal>Competitions &amp; recognition.</h2>
+      <div class="achievements-grid">
+
+        <article class="achievement-card achievement-card--photo" data-reveal>
+          <img src="assets/images/achievement-tnwise-2025.jpg" alt="Receiving the TNWISE 2025 Special Mention Prize on stage" class="achievement-card__image">
+          <div class="achievement-card__body">
+            <h3 class="achievement-card__title">Special Mention Prize — TANCAM Hackathon (TNWISE 2025)</h3>
+            <p class="achievement-card__meta">&#8377;10,000 &middot; Smart Assistive Technology track</p>
+          </div>
+        </article>
+
+        <article class="achievement-card achievement-card--text" data-reveal>
+          <span class="achievement-card__icon">&#127942;</span>
+          <div class="achievement-card__body">
+            <h3 class="achievement-card__title">4th Place — State-Level Hackathon</h3>
+            <p class="achievement-card__meta">Among 250+ competing teams</p>
+          </div>
+        </article>
+
+        <article class="achievement-card achievement-card--photo" data-reveal>
+          <img src="assets/images/achievement-education-minister.jpg" alt="Receiving a Silver Medal from the Education Minister" class="achievement-card__image">
+          <div class="achievement-card__body">
+            <h3 class="achievement-card__title">Silver Medal — Academic Excellence</h3>
+            <p class="achievement-card__meta">Presented by the Education Minister, 2022</p>
+          </div>
+        </article>
+
+        <article class="achievement-card achievement-card--text" data-reveal>
+          <span class="achievement-card__icon">&#11088;</span>
+          <div class="achievement-card__body">
+            <h3 class="achievement-card__title">Young Scientist Award</h3>
+            <p class="achievement-card__meta">2022</p>
+          </div>
+        </article>
+
+        <article class="achievement-card achievement-card--photo" data-reveal>
+          <img src="assets/images/achievement-symposium.jpg" alt="Group photo at IMPERIO 2K24 technical symposium" class="achievement-card__image">
+          <div class="achievement-card__body">
+            <h3 class="achievement-card__title">Active Technical Participation</h3>
+            <p class="achievement-card__meta">IMPERIO 2K24 National-Level Symposium</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <p>&copy; 2026 Rasiha Krishnan. Built with HTML, CSS &amp; JavaScript.</p>
+    <ul class="site-footer__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="journey.html">Connect</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
